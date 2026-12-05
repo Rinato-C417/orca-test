@@ -1,0 +1,36 @@
+# ---- Go 编译产物 ----
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+*.prof
+coverage.txt
+bin/
+dist/
+build/
+
+# ---- Go 工作区 ----
+go.work
+go.work.sum
+# vendor/            # 需要 vendor 提交时再打开
+
+# ---- 环境变量 / 密钥 ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ---- 编辑器 / IDE ----
+.idea/
+.vscode/
+*.swp
+
+# ---- 系统 / 临时 ----
+.DS_Store
+Thumbs.db
+desktop.ini
+tmp/

@@ -1,0 +1,32 @@
+# 默认：文本文件自动识别，检出统一用 LF（覆盖 Windows 上的 autocrlf=true）
+* text=auto eol=lf
+
+# 源码 / 配置强制 LF
+*.go      text eol=lf
+*.mod     text eol=lf
+*.sum     text eol=lf
+*.md      text eol=lf
+*.yml     text eol=lf
+*.yaml    text eol=lf
+*.json    text eol=lf
+*.sql     text eol=lf
+*.sh      text eol=lf
+
+# Windows 专属脚本保持 CRLF
+*.ps1     text eol=crlf
+*.bat     text eol=crlf
+*.cmd     text eol=crlf
+
+# 二进制，不做换行符转换与文本 diff
+*.png     binary
+*.jpg     binary
+*.jpeg    binary
+*.gif     binary
+*.ico     binary
+*.pdf     binary
+*.zip     binary
+*.gz      binary
+*.exe     binary
+
+# go.sum 合并时取并集，避免并发依赖更新冲突
+go.sum    merge=union
